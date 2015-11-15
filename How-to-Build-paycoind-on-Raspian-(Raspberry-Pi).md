@@ -6,8 +6,8 @@ If you have larger than a 4gb SD card and are using the 4GB image for Raspian yo
 
 # Create Swap
     sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
-    mkswap /var/swap.img
-    swapon /var/swap.img
+    sudo mkswap /var/swap.img
+    sudo swapon /var/swap.img
 
 # Setup your Development Environment 
     sudo apt-get update
