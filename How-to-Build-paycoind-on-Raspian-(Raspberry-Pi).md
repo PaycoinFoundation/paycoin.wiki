@@ -1,6 +1,15 @@
 This is the process I used to create a Paycoin Node on a [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi) running Raspian.
 
+# Remove some Unneeded Software
+    sudo apt-get remove --purge libreoffice*
+    sudo apt-get clean
+    sudo apt-get autoremove
+
+The above steps saves about 300mb of space.
+
 Due to running on a [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi) you do not have enough [RAM](https://en.wikipedia.org/wiki/Ram) to build so we got to build Virtual [RAM](https://en.wikipedia.org/wiki/Ram) Know as [SWAP](https://wiki.debian.org/Swap)
+
+Type `df -k` and if the top line is 3.9gb and you have larger than a 4gb sd card read the following paragraph. 
 
 If you have larger than a 4gb SD card and are using the 4GB image for Raspian you can follow [this tutorial](http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/troubleshooting/expand-filesystem-issues) to expand the file system so you get full use out of the SD card.
 
@@ -13,9 +22,10 @@ If you have larger than a 4gb SD card and are using the 4GB image for Raspian yo
     sudo apt-get update
     sudo apt-get upgrade
     sudo apt-get install -y git
-    sudo apt-get install -y build-essential
+    sudo apt-get install -y vim (If you want VI)
+    sudo apt-get install -y build-essential (this was 
     sudo apt-get install -y libdb++-dev
-    sudo apt-get install -y autoconf libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev libqrencode-dev
+    sudo apt-get install -y autoconf libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev libqrencode-dev (FYI 304MB download)
     sudo apt-get install -y libdb5.3
 
 # Download newest Paycoin source
