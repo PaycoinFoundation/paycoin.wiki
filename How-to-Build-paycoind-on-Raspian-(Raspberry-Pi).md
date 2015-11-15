@@ -2,6 +2,8 @@ This is the process I used to create a Paycoin Node on a [Raspberry Pi](https://
 
 Due to running on a [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi) you do not have enough [RAM](https://en.wikipedia.org/wiki/Ram) to build so we got to build Virtual [RAM](https://en.wikipedia.org/wiki/Ram) Know as [SWAP](https://wiki.debian.org/Swap)
 
+If you have larger than a 4gb SD card and are using the 4GB image for Raspian you can follow [this tutorial](http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/troubleshooting/expand-filesystem-issues) to expand the file system so you get full use out of the SD card.
+
 # Create Swap
     dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
     mkswap /var/swap.img
