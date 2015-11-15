@@ -34,8 +34,11 @@ If you have larger than a 4gb SD card and are using the 4GB image for Raspian yo
 
 # Start Building paycoin
     cd /opt/paycoin/src
+
+_This is the longest step and why extra RAM is needed. Run it overnight or when you have other things to do, it **will** take a long time_
+    
     sudo make -f makefile.unix USE_UPNP=-
-    sudo cp paycoind /usr/local/bin *(this allows you to type paycoind "wallet command" from any directory) *
+    sudo cp paycoind /usr/local/bin (this allows you to type paycoind "wallet command" from any directory)
 
 # Run Paycoind & Setup Paycoin.conf
     cd ~
