@@ -23,7 +23,7 @@ If you have larger than a 4gb SD card and are using the 4GB image for Raspian yo
     sudo apt-get upgrade
     sudo apt-get install -y git
     sudo apt-get install -y vim (If you want VI)
-    sudo apt-get install -y build-essential (this was 
+    sudo apt-get install -y build-essential (this was already up to date for me (@tvl83) but it doesn't hurt)
     sudo apt-get install -y libdb++-dev
     sudo apt-get install -y autoconf libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev libqrencode-dev (FYI 304MB download)
     sudo apt-get install -y libdb5.3
@@ -80,3 +80,35 @@ _This is the longest step and why extra RAM is needed. Run it overnight or when 
     paycoind help
     paycoind listtransactions
     paycoind listminting
+
+# Clean up the Home Directory
+These commands will remove unneeded folders.
+    	rmdir Templates
+	rmdir Public
+	rmdir Music
+	rmdir Downloads
+	rmdir Videos
+	rmdir Documents
+	rmdir Desktop
+	cd python_games
+	rm *.*
+	cd ..
+	rmdir python_games
+	
+# Add `ll` command alias
+	vi .bashrc
+	Find line 85 manually or if you type
+	/alias
+	It will get you close and you can scroll down a few lines
+	type _i_ to get in edit mode
+	Remove the _#_ on that line
+	I personally like to add _ah_ to the end of the command so the line should look like this:
+	alias ll='ls -lah'
+	
+This will give you an easier to read directory listing
+
+![http://i.imgur.com/Zn0r2eD.png](http://i.imgur.com/Zn0r2eD.png)
+
+rather than 
+
+![http://i.imgur.com/zyWEwCE.png](http://i.imgur.com/zyWEwCE.png)
