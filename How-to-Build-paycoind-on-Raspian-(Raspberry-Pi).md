@@ -96,14 +96,16 @@ These commands will remove unneeded folders.
 	rmdir python_games
 	
 # Add `ll` command alias
-	vi .bashrc
-	Find line 85 manually or if you type
-	/alias
-	It will get you close and you can scroll down a few lines
-	type _i_ to get in edit mode
-	Remove the _#_ on that line
-	I personally like to add _ah_ to the end of the command so the line should look like this:
-	alias ll='ls -lah'
+- `vi .bashrc`
+- Find line 85 manually or if you type
+- `/alias`
+- It will get you close and you can scroll down a few lines
+- type **i** to get in insert mode
+- Remove the **#** on line 85
+- I personally like to add **ah** to the end of the command so the line should look like this:
+- `alias ll='ls -lah'`
+- hit the esc key
+- type `:wq` w = write (save) and q = quit
 	
 This will give you an easier to read directory listing
 
