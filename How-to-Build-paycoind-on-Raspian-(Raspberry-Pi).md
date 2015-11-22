@@ -9,7 +9,7 @@ The above steps saves about 300mb of space.
 
 Due to running on a [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi) you do not have enough [RAM](https://en.wikipedia.org/wiki/Ram) to build so we got to build Virtual [RAM](https://en.wikipedia.org/wiki/Ram) Know as [SWAP](https://wiki.debian.org/Swap)
 
-Type `df -k` and if the top line is 3.9gb and you have larger than a 4gb sd card read the following paragraph. 
+Type `df -k -Bg` and if the top line is 3.9gb and you have larger than a 4gb sd card read the following paragraph. 
 
 If you have larger than a 4gb SD card and are using the 4GB image for Raspian you can follow [this tutorial](http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/troubleshooting/expand-filesystem-issues) to expand the file system so you get full use out of the SD card.
 
