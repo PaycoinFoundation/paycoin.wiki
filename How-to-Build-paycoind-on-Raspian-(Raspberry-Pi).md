@@ -24,7 +24,7 @@ If you have larger than a 4gb SD card and are using the 4GB image for Raspian yo
     sudo apt-get install -y git
     sudo apt-get install -y build-essential
     sudo apt-get install -y libdb++-dev
-    sudo apt-get install -y autoconf libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev libqrencode-dev (FYI 304MB download)
+    sudo apt-get install -y autoconf libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev libqrencode-dev
     sudo apt-get install -y libdb5.3
 
 # Download newest Paycoin source
